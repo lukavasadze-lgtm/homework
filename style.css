@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.firsth1 {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 60px;
+  font-weight: bolder;
+}
+.planwrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 60px;
+  font-family: Arial, sans-serif;
+  margin-top: 70px;
+}
+.plancard {
+  width: 300px;
+  height: 450px;
+  padding: 40px 30px;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  text-align: center;
+  background: #ffffff;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+.plancard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+.mainplan {
+  border: 3px solid #2563eb;
+  width: 340px;
+  height: 470px;
+  padding: 60px 40px;
+  transform: scale(1.12);
+}
+.plantitle {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.pricewrap {
+  margin: 20px 0;
+}
+.pricebig {
+  font-size: 48px;
+  font-weight: bold;
+}
+.pricetext {
+  font-size: 16px;
+  color: #555;
+}
+.featurelist {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 30px;
+}
+.featurelist li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.planbtn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: 2px solid #2563eb;
+  background: transparent;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.planbtn:hover {
+  background: #2563eb;
+  color: white;
+}
+.activebtn {
+  background: #2563eb;
+  color: white;
+}
+ul {
+  font-weight: bold;
+}
+
